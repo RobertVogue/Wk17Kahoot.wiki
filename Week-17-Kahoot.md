@@ -1,5 +1,5 @@
 ## 1. What gets printed with the following code?
--insert pic-
+![](https://i.postimg.cc/4NbVGwqD/1.png)
 ### 1 (2,3) {'age':21}
 ***
 ## 2. Which command will correctly ask the user for their age?
