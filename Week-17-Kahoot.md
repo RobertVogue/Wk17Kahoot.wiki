@@ -40,5 +40,37 @@
 ***
 ## 12. Who invented Python?
 ### Guido Van Rossum
+***
+## 13. What will the code evaluate to...?
+-insert pic-
+### True
+***
+## 11. What will the code evaluate to...?
+-insert pic-
+### True
+***
+## 11. What will the code evaluate to...?
+-insert pic-
+### True
+***
+## 11. What will the code evaluate to...?
+-insert pic-
+### True
+***
+## 11. What will the code evaluate to...?
+-insert pic-
+### True
+***
+## 11. What will the code evaluate to...?
+-insert pic-
+### True
+***
+## 11. What will the code evaluate to...?
+-insert pic-
+### True
+***
+## 11. What will the code evaluate to...?
+-insert pic-
+### True
 
 
