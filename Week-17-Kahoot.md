@@ -43,34 +43,46 @@
 ***
 ## 13. What will the code evaluate to...?
 -insert pic-
-### True
+### [0, 1, 4, 9, 16]
 ***
-## 11. What will the code evaluate to...?
+## 14. What makes sets different from other data structures?
+### Each element is unique
+***
+## 15. What will the code evaluate to...?
+-insert pic-
+### 'orange'
+***
+## 16. What is the result of print(int('42.0'))?
+### ValueError
+***
+## 17. What two parameters does the built-in function filter() take??
+### filter(function, iterable)
+***
+## 18. What will the code evaluate to...?
+-insert pic-
+### 2
+***
+## 19. What values will be included in this range?
+-insert pic-
+### 10, -40, -70
+***
+## 20. What will the code evaluate to...?
+-insert pic-
+### [90, 91, 99, 90]
+***
+## 21. What will the code evaluate to...?
 -insert pic-
 ### True
 ***
-## 11. What will the code evaluate to...?
--insert pic-
-### True
+## 22. What decorator would you use on a class method?
+### @property
 ***
-## 11. What will the code evaluate to...?
--insert pic-
-### True
+## 23. What is the result of print(5//2)?
+### 2
 ***
-## 11. What will the code evaluate to...?
--insert pic-
-### True
+## 24. What keywords can be used in an if statement?
+### if, elif, else
 ***
-## 11. What will the code evaluate to...?
+## 24. What will the code evaluate to...?
 -insert pic-
-### True
-***
-## 11. What will the code evaluate to...?
--insert pic-
-### True
-***
-## 11. What will the code evaluate to...?
--insert pic-
-### True
-
-
+### {2:4, 4:16, 6:36}
