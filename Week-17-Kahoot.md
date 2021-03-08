@@ -70,19 +70,15 @@
 ![](https://i.postimg.cc/XqxjHZ1z/12.png)
 ### [90, 91, 99, 90]
 ***
-## 21. What will the code evaluate to...?
--insert pic-
-### True
-***
-## 22. What decorator would you use on a class method?
+## 21. What decorator would you use on a class method?
 ### @property
 ***
-## 23. What is the result of print(5//2)?
+## 22. What is the result of print(5//2)?
 ### 2
 ***
-## 24. What keywords can be used in an if statement?
+## 23. What keywords can be used in an if statement?
 ### if, elif, else
 ***
 ## 24. What will the code evaluate to...?
--insert pic-
+![](https://i.postimg.cc/05Cy2350/13.png)
 ### {2:4, 4:16, 6:36}
